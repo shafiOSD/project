@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="member2.css">
+</head>
+<body>
+<main class="auth-box">
+  <div class="card">
+    <h1>Welcome back</h1>
+    <p class="muted">Log in to book and manage appointments.</p>
+    <form id="loginForm" novalidate>
+      <label for="email">Email or phone</label>
+      <input type="email" name="email" id="email">
+	  <br>
+      <label for="password">Password</label>
+      <input type="password" id="password">
+      <div id="msg" class="alert alert-error" hidden></div>
+      <button class="btn btn-block" type="submit">Log in</button>
+    </form>
+    <p class="muted">New here? <a href="register.html">Create an account</a></p>
+  </div>
+</main>
+</body>
+</html>

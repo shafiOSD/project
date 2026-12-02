@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="member2.css">
+</head>
+<body>
+
+<main class="auth-box">
+  <div class="card">
+    <h1>Create your account</h1>
+    <div class="toggle">
+      <button type="button" class="active" data-type="customer">I am a customer</button>
+      <button type="button" data-type="provider">I am a service provider</button>
+    </div>
+    <form id="registerForm" novalidate>
+      <label for="fullName">Full name</label>
+      <input type="text" name="name" id="name">
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email">
+      <label for="phone">Phone</label>
+      <input type="tel" name="phone" autocomplete="tel">
+      <div id="providerFields" hidden>
+        <label for="shopName">Shop name</label>
+
+      </div>
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="new-password">
+      <label for="confirmPassword">Confirm password</label>
+      <input id="confirmPassword" type="password" autocomplete="new-password">
+      <div id="msg" class="alert alert-error" hidden></div>
+      <button class="btn btn-block" type="submit">Create account</button>
+    </form>
+    <div id="done" hidden>
+      <div class="alert alert-success" id="doneText"></div>
+      <p><a href="login.html">Go to login</a></p>
+    </div>
+    <p class="muted">Already registered? <a href="login.html">Log in</a></p>
+  </div>
+</main>
+</body>
+</html>
